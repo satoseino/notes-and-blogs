@@ -2,7 +2,7 @@
 author: Sato Seinosuke
 title: MacBook with Homebrew
 date: 2025-10-27T13:36:55-04:00
-draft: false
+draft: true
 layout: docs
 subtitle: Set up an ARM-chip MacBook as developer machine using Homebrew as package manager.
 tags:
