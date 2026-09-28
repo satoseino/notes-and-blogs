@@ -53,14 +53,14 @@ gpg --list-secret-keys --keyid-format=long
 If the output of the command above is something like,
 
 ``` 
-/Users/hubot/.gnupg/secring.gpg
-------------------------------------
-sec   4096R/3AA5C34371567BD2 2016-03-10 [expires: 2017-03-10]
-uid                          Hubot <hubot@example.com>
-ssb   4096R/4BB6D45482678BE3 2016-03-10
+[keyboxd]
+---------
+sec   rsa3072/41996E9C463CE073 2026-09-26 [SC]
+      E85F342A435382B5DB8C10C941996E9C463CE073
+uid                 [ultimate] Sato Seinosuke (Commit-signing for GitHub) <72355409+satoseino@users.noreply.github.com>
 ```
 
-the `$KEYID` that we can use in most other commands is `3AA5C34371567BD2`.
+the `$KEYID` that we can use in most other commands is `41996E9C463CE073`.
 
 ### Export public key to base64-encoded format
 
